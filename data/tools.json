@@ -1,0 +1,12 @@
+[
+  {
+    "tool_slug": "example-tool",
+    "tool_display_name": "Example Tool",
+    "short_description": "A sample tool for demonstration purposes.",
+    "primary_usage": "General development",
+    "outputs": ["Sample output"],
+    "typical_use_cases": ["Testing", "Prototyping"],
+    "beginner_friendly": true,
+    "learning_note": "Simple to get started with."
+  }
+]
